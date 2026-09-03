@@ -1,1 +1,3 @@
-##Arquitectura
+Arquitectura
+
+Arquitectura del proyecto.
